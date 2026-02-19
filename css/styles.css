@@ -1,0 +1,25 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Oxanium', cursive;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(#22d4f4fa, #ffffff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.pokedex {
+  position: relative;
+  width: 90vw;
+  max-width: 512px;
+  aspect-ratio: 512 / 717;
+  background-image: url("../sources/pokedex (1) (2).png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
