@@ -1,16 +1,16 @@
 * {
+  box-sizing: border-box;
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
-  font-family: 'Oxanium', cursive;
+  font-family: "Oxanium", sans-serif;
 }
 
 body {
   min-height: 100vh;
-  background: linear-gradient(#22d4f4fa, #ffffff);
   display: flex;
   justify-content: center;
   align-items: center;
+  background: linear-gradient(#22d4f4fa, #ffffff);
 }
 
 .pokedex {
@@ -18,8 +18,113 @@ body {
   width: 90vw;
   max-width: 512px;
   aspect-ratio: 512 / 717;
-  background-image: url("../sources/pokedex (1) (2).png");
+  background-image: url("../sources/pokedex\ \(1\)\ \(2\).png");
   background-repeat: no-repeat;
   background-position: center;
   background-size: contain;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.screen {
+  position: absolute;
+  top: 22%;
+  left: 10%;
+  width: 80%;
+  height: 38%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.screen-inner {
+  width: 100%;
+  height: 100%;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.sprite-wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.sprite {
+  max-width: 90%;
+  max-height: 80%;
+}
+
+.idpoke {
+  position: absolute;
+  bottom: 1.5%;
+  left: 47%;
+  width: 67%;
+  display: flex;
+  font-weight: 700;
+  font-size: clamp(16px, 2.4vw, 22px);
+}
+
+.numberpoke {
+  opacity: 0.7;
+}
+
+.dash {
+  margin: 0 4px;
+  opacity: 0.7;
+}
+
+.namepoke {
+  text-transform: capitalize;
+}
+
+.search-form {
+  position: absolute;
+  bottom: 24%;
+  left: 13%;
+  width: 65%;
+}
+
+.search-form input {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  box-shadow: 0 3px 0 rgba(0,0,0,0.4);
+}
+
+.buttons {
+  position: absolute;
+  bottom: 10%;
+  left: 12%;
+  width: 67%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.btn {
+  width: 45%;
+  padding: 10px 0;
+  border: none;
+  border-radius: 6px;
+  background-color: #2b2b2b;
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  box-shadow: 0 4px 0 #111;
+  transition: transform 0.05s, box-shadow 0.05s;
+}
+
+.btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #111;
 }

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,8 +9,35 @@
 </head>
 <body>
   <div class="pokedex">
-    
+    <!-- Pantalla gris -->
+    <div class="screen">
+      <div class="screen-inner">
+        <!-- Imagen / sprite del pokemon -->
+        <div class="sprite-wrapper">
+          <img src="./sources/pokemon/meowth.png" alt="Pokemon" class="sprite">
+        </div>
+
+        <!-- Nombre y número -->
+        <div class="idpoke">
+          <span class="numberpoke">52</span>
+          <span class="dash">-</span>
+          <span class="namepoke">Meowth</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Buscador -->
+    <form class="search-form">
+      <input type="text" id="search" placeholder="Name or Number">
+    </form>
+
+    <!-- Botones -->
+    <div class="buttons">
+      <button type="button" class="btn prev">Prev &lt;</button>
+      <button type="button" class="btn next">Next &gt;</button>
+    </div>
   </div>
+
   <script src="./js/main.js"></script>
 </body>
 </html>
